@@ -1,0 +1,20 @@
+Rhea Bose
+Email: rhea.bose@gmail.com
+
+EDUCATION
+Institute 20
+B.Tech Computer Science
+CGPA: 8.00/10
+
+SKILLS
+Python
+SQL
+Git
+
+PROJECTS
+Project 20
+Technologies: Python, SQL
+Built project number 20.
+
+CERTIFICATIONS
+Certification 20

@@ -1,0 +1,20 @@
+Meera Iyer
+Email: meera.iyer@gmail.com
+
+EDUCATION
+Institute 8
+B.Tech Computer Science
+CGPA: 8.80/10
+
+SKILLS
+Python
+SQL
+Git
+
+PROJECTS
+Project 8
+Technologies: Python, SQL
+Built project number 8.
+
+CERTIFICATIONS
+Certification 8

@@ -1,0 +1,32 @@
+{
+    "full_name": "Chloe Vance",
+    "email": "chloe.art@design.net",
+    "education": [
+        {
+            "institution": "Rhode Island School of Design",
+            "degree": "BFA in Graphic Design",
+            "cgpa": ""
+        }
+    ],
+    "skills": {
+        "programming_languages": [],
+        "frameworks": [],
+        "databases": [],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [],
+        "ai_ml_tools": []
+    },
+    "projects": [
+        {
+            "project_name": "Brand Rebirth",
+            "technologies_used": [
+                "Adobe Creative Cloud",
+                "Figma",
+                "Sketch"
+            ],
+            "description": "Completely overhauled the visual identity for a major retail chain"
+        }
+    ],
+    "certifications": []
+}

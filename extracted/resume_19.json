@@ -1,0 +1,22 @@
+{
+    "full_name": "Typy McType",
+    "email": "typy@email.com",
+    "education": [
+        {
+            "institution": "High School",
+            "degree": "Diploma",
+            "cgpa": "Not Available"
+        }
+    ],
+    "skills": {
+        "programming_languages": [],
+        "frameworks": [],
+        "databases": [],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [],
+        "ai_ml_tools": []
+    },
+    "projects": [],
+    "certifications": []
+}

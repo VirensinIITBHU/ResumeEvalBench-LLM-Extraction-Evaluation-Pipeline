@@ -1,0 +1,35 @@
+{
+    "full_name": "Elon T",
+    "email": "elon@startup.io",
+    "education": [
+        {
+            "institution": "Stanford University",
+            "degree": "Ph.D. Applied Physics",
+            "cgpa": ""
+        }
+    ],
+    "skills": {
+        "programming_languages": [
+            "Python"
+        ],
+        "frameworks": [],
+        "databases": [],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [],
+        "ai_ml_tools": []
+    },
+    "projects": [
+        {
+            "project_name": "Startup Alpha",
+            "technologies_used": [],
+            "description": "Founded and sold a web software company for $300M"
+        },
+        {
+            "project_name": "Startup Beta",
+            "technologies_used": [],
+            "description": "Designed reusable rocket schematics"
+        }
+    ],
+    "certifications": []
+}

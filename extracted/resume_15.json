@@ -1,0 +1,28 @@
+{
+    "full_name": "William Globe",
+    "email": "will@globe.theater",
+    "education": [
+        {
+            "institution": "Juilliard",
+            "degree": "B.A. Drama",
+            "cgpa": "Not provided"
+        }
+    ],
+    "skills": {
+        "programming_languages": [],
+        "frameworks": [],
+        "databases": [],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [],
+        "ai_ml_tools": []
+    },
+    "projects": [
+        {
+            "project_name": "Hamlet",
+            "technologies_used": [],
+            "description": "Played the lead role in a 6-month international tour."
+        }
+    ],
+    "certifications": []
+}

@@ -1,0 +1,25 @@
+{
+    "full_name": "Sarah Smith",
+    "email": "sarah.nursing@email.com",
+    "education": [
+        {
+            "institution": "Johns Hopkins University",
+            "degree": "Bachelor of Science in Nursing (BSN)",
+            "cgpa": ""
+        }
+    ],
+    "skills": {
+        "programming_languages": [],
+        "frameworks": [],
+        "databases": [],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [],
+        "ai_ml_tools": []
+    },
+    "projects": [],
+    "certifications": [
+        "BLS Certified",
+        "First Aid"
+    ]
+}

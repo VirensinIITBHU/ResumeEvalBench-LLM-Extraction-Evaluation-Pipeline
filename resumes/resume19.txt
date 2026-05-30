@@ -1,0 +1,20 @@
+Aman Tiwari
+Email: aman.tiwari@gmail.com
+
+EDUCATION
+Institute 19
+B.Tech Computer Science
+CGPA: 8.90/10
+
+SKILLS
+Python
+SQL
+Git
+
+PROJECTS
+Project 19
+Technologies: Python, SQL
+Built project number 19.
+
+CERTIFICATIONS
+Certification 19

@@ -1,0 +1,39 @@
+{
+    "full_name": "Priya Nair",
+    "email": "priya.nair@gmail.com",
+    "education": [
+        {
+            "institution": "Institute 2",
+            "degree": "B.Tech Computer Science",
+            "cgpa": "8.20/10"
+        }
+    ],
+    "skills": {
+        "programming_languages": [
+            "Python"
+        ],
+        "frameworks": [],
+        "databases": [
+            "SQL"
+        ],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [
+            "Git"
+        ],
+        "ai_ml_tools": []
+    },
+    "projects": [
+        {
+            "project_name": "Project 2",
+            "technologies_used": [
+                "Python",
+                "SQL"
+            ],
+            "description": "Built project number 2."
+        }
+    ],
+    "certifications": [
+        "Certification 2"
+    ]
+}

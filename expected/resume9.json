@@ -1,0 +1,38 @@
+{
+    "full_name": "Aditya Jain",
+    "email": "aditya.jain@gmail.com",
+    "education": [
+        {
+            "institution": "Institute 9",
+            "degree": "B.Tech Computer Science",
+            "cgpa": "8.90/10"
+        }
+    ],
+    "skills": {
+        "programming_languages": [
+            "Python",
+            "SQL"
+        ],
+        "frameworks": [],
+        "databases": [],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [
+            "Git"
+        ],
+        "ai_ml_tools": []
+    },
+    "projects": [
+        {
+            "project_name": "Project 9",
+            "technologies_used": [
+                "Python",
+                "SQL"
+            ],
+            "description": "Built project number 9."
+        }
+    ],
+    "certifications": [
+        "Certification 9"
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "full_name": "Dr. Alan Turing Jr.",
+    "email": "alan.turing@university.edu",
+    "education": [
+        {
+            "institution": "MIT",
+            "degree": "Ph.D. in Artificial Intelligence",
+            "cgpa": ""
+        },
+        {
+            "institution": "Stanford",
+            "degree": "M.S. in Computer Science",
+            "cgpa": ""
+        }
+    ],
+    "skills": {
+        "programming_languages": [
+            "C++",
+            "PyTorch",
+            "TensorFlow"
+        ],
+        "frameworks": [],
+        "databases": [],
+        "cloud_platforms": [],
+        "ml_frameworks": [
+            "PyTorch",
+            "TensorFlow"
+        ],
+        "devops_tools": [],
+        "ai_ml_tools": [
+            "PyTorch",
+            "TensorFlow"
+        ]
+    },
+    "projects": [
+        {
+            "project_name": "Neural Net Optimization",
+            "technologies_used": [
+                "PyTorch",
+                "TensorFlow",
+                "C++"
+            ],
+            "description": "Reduced training time for LLMs by 15% using novel gradient descent methods."
+        },
+        {
+            "project_name": "Quantum Algorithms",
+            "technologies_used": [
+                "PyTorch",
+                "TensorFlow",
+                "C++"
+            ],
+            "description": "Simulated Shor's algorithm on a 16-qubit system."
+        }
+    ],
+    "certifications": []
+}

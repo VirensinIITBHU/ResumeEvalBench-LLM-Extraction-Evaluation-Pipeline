@@ -1,0 +1,42 @@
+{
+    "full_name": "John Nash",
+    "email": "jn@math.com",
+    "education": [
+        {
+            "institution": "Princeton University",
+            "degree": "Ph.D. in Mathematics",
+            "cgpa": ""
+        }
+    ],
+    "skills": {
+        "programming_languages": [
+            "R",
+            "C++"
+        ],
+        "frameworks": [],
+        "databases": [],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [],
+        "ai_ml_tools": [
+            "Stochastic Calculus",
+            "Game Theory"
+        ]
+    },
+    "projects": [
+        {
+            "project_name": "High Frequency Trading Bot",
+            "technologies_used": [
+                "R",
+                "C++"
+            ],
+            "description": "Developed a statistical arbitrage model achieving 12% alpha."
+        },
+        {
+            "project_name": "Equilibrium Models",
+            "technologies_used": [],
+            "description": "Authored a paper on non-cooperative games."
+        }
+    ],
+    "certifications": []
+}

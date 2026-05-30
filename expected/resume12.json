@@ -1,0 +1,38 @@
+{
+    "full_name": "Ritika Roy",
+    "email": "ritika.roy@gmail.com",
+    "education": [
+        {
+            "institution": "Institute 12",
+            "degree": "B.Tech Computer Science",
+            "cgpa": "8.20/10"
+        }
+    ],
+    "skills": {
+        "programming_languages": [
+            "Python",
+            "SQL"
+        ],
+        "frameworks": [],
+        "databases": [],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [
+            "Git"
+        ],
+        "ai_ml_tools": []
+    },
+    "projects": [
+        {
+            "project_name": "Project 12",
+            "technologies_used": [
+                "Python",
+                "SQL"
+            ],
+            "description": "Built project number 12."
+        }
+    ],
+    "certifications": [
+        "Certification 12"
+    ]
+}

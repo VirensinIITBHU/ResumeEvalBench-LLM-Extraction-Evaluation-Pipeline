@@ -1,0 +1,20 @@
+Ritika Roy
+Email: ritika.roy@gmail.com
+
+EDUCATION
+Institute 12
+B.Tech Computer Science
+CGPA: 8.20/10
+
+SKILLS
+Python
+SQL
+Git
+
+PROJECTS
+Project 12
+Technologies: Python, SQL
+Built project number 12.
+
+CERTIFICATIONS
+Certification 12

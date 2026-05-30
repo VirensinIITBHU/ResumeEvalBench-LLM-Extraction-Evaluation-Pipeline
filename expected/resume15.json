@@ -1,0 +1,38 @@
+{
+    "full_name": "Yash Malhotra",
+    "email": "yash.malhotra@gmail.com",
+    "education": [
+        {
+            "institution": "Institute 15",
+            "degree": "B.Tech Computer Science",
+            "cgpa": "8.50/10"
+        }
+    ],
+    "skills": {
+        "programming_languages": [
+            "Python",
+            "SQL"
+        ],
+        "frameworks": [],
+        "databases": [],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [
+            "Git"
+        ],
+        "ai_ml_tools": []
+    },
+    "projects": [
+        {
+            "project_name": "Project 15",
+            "technologies_used": [
+                "Python",
+                "SQL"
+            ],
+            "description": "Built project number 15."
+        }
+    ],
+    "certifications": [
+        "Certification 15"
+    ]
+}

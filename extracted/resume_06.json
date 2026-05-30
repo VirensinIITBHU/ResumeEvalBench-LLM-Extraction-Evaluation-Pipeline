@@ -1,0 +1,22 @@
+{
+    "full_name": "Timmy Teen",
+    "email": "",
+    "education": [
+        {
+            "institution": "Central High School",
+            "degree": "",
+            "cgpa": ""
+        }
+    ],
+    "skills": {
+        "programming_languages": [],
+        "frameworks": [],
+        "databases": [],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [],
+        "ai_ml_tools": []
+    },
+    "projects": [],
+    "certifications": []
+}

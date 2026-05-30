@@ -1,0 +1,20 @@
+Yash Malhotra
+Email: yash.malhotra@gmail.com
+
+EDUCATION
+Institute 15
+B.Tech Computer Science
+CGPA: 8.50/10
+
+SKILLS
+Python
+SQL
+Git
+
+PROJECTS
+Project 15
+Technologies: Python, SQL
+Built project number 15.
+
+CERTIFICATIONS
+Certification 15

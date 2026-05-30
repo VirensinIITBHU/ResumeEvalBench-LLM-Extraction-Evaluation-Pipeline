@@ -1,0 +1,35 @@
+{
+    "full_name": "Sgt. Marcus Vance",
+    "email": "mvance@mil.com",
+    "education": [
+        {
+            "institution": "West Point",
+            "degree": "B.A. Military History",
+            "cgpa": ""
+        }
+    ],
+    "skills": {
+        "programming_languages": [],
+        "frameworks": [],
+        "databases": [],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [],
+        "ai_ml_tools": [
+            "Logistics",
+            "Weapons handling",
+            "Tactical Comms"
+        ]
+    },
+    "projects": [
+        {
+            "project_name": "Operation Logistics Overhaul",
+            "technologies_used": [],
+            "description": "Redesigned supply chain for forward operating bases"
+        }
+    ],
+    "certifications": [
+        "Secret Clearance",
+        "Six Sigma Green Belt"
+    ]
+}

@@ -1,0 +1,38 @@
+{
+    "full_name": "Manav Joshi",
+    "email": "manav.joshi@gmail.com",
+    "education": [
+        {
+            "institution": "Institute 13",
+            "degree": "B.Tech Computer Science",
+            "cgpa": "8.30/10"
+        }
+    ],
+    "skills": {
+        "programming_languages": [
+            "Python",
+            "SQL"
+        ],
+        "frameworks": [],
+        "databases": [],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [
+            "Git"
+        ],
+        "ai_ml_tools": []
+    },
+    "projects": [
+        {
+            "project_name": "Project 13",
+            "technologies_used": [
+                "Python",
+                "SQL"
+            ],
+            "description": "Built project number 13."
+        }
+    ],
+    "certifications": [
+        "Certification 13"
+    ]
+}

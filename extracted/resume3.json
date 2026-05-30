@@ -1,0 +1,39 @@
+{
+    "full_name": "Rahul Gupta",
+    "email": "rahul.gupta@gmail.com",
+    "education": [
+        {
+            "institution": "Institute 3",
+            "degree": "B.Tech Computer Science",
+            "cgpa": "8.30/10"
+        }
+    ],
+    "skills": {
+        "programming_languages": [
+            "Python"
+        ],
+        "frameworks": [],
+        "databases": [
+            "SQL"
+        ],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [
+            "Git"
+        ],
+        "ai_ml_tools": []
+    },
+    "projects": [
+        {
+            "project_name": "Project 3",
+            "technologies_used": [
+                "Python",
+                "SQL"
+            ],
+            "description": "Built project number 3."
+        }
+    ],
+    "certifications": [
+        "Certification 3"
+    ]
+}

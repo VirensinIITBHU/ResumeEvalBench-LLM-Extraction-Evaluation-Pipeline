@@ -1,0 +1,20 @@
+Siddharth Rao
+Email: siddharth.rao@gmail.com
+
+EDUCATION
+Institute 5
+B.Tech Computer Science
+CGPA: 8.50/10
+
+SKILLS
+Python
+SQL
+Git
+
+PROJECTS
+Project 5
+Technologies: Python, SQL
+Built project number 5.
+
+CERTIFICATIONS
+Certification 5

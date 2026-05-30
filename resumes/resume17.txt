@@ -1,0 +1,20 @@
+Nikhil Arora
+Email: nikhil.arora@gmail.com
+
+EDUCATION
+Institute 17
+B.Tech Computer Science
+CGPA: 8.70/10
+
+SKILLS
+Python
+SQL
+Git
+
+PROJECTS
+Project 17
+Technologies: Python, SQL
+Built project number 17.
+
+CERTIFICATIONS
+Certification 17

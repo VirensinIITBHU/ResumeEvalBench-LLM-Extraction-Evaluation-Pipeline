@@ -1,0 +1,54 @@
+{
+    "full_name": "Alice Color",
+    "email": "alice@freelance.design",
+    "education": [
+        {
+            "institution": "Codecademy",
+            "degree": "Self-taught Developer",
+            "cgpa": "No formal degree"
+        }
+    ],
+    "skills": {
+        "programming_languages": [
+            "JavaScript",
+            "HTML",
+            "CSS"
+        ],
+        "frameworks": [
+            "React",
+            "Next.js"
+        ],
+        "databases": [],
+        "cloud_platforms": [
+            "Shopify"
+        ],
+        "ml_frameworks": [],
+        "devops_tools": [],
+        "ai_ml_tools": []
+    },
+    "projects": [
+        {
+            "project_name": "E-commerce Redesign",
+            "technologies_used": [
+                "Shopify",
+                "React",
+                "CSS",
+                "HTML"
+            ],
+            "description": "Built a Shopify frontend for a local boutique."
+        },
+        {
+            "project_name": "Portfolio Template",
+            "technologies_used": [
+                "Next.js",
+                "React",
+                "CSS",
+                "HTML"
+            ],
+            "description": "Created an open-source Next.js template."
+        }
+    ],
+    "certifications": [
+        "Google Analytics Certified"
+    ]
+}

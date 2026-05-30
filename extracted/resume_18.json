@@ -1,0 +1,30 @@
+{
+    "full_name": "Pinkie Pie",
+    "email": "pinkiepie@ponyville.com",
+    "education": [
+        {
+            "institution": "Ponyville High",
+            "degree": "High School Diploma",
+            "cgpa": "N/A"
+        }
+    ],
+    "skills": {
+        "programming_languages": [],
+        "frameworks": [],
+        "databases": [],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [],
+        "ai_ml_tools": []
+    },
+    "projects": [
+        {
+            "project_name": "The Grand Galloping Gala",
+            "technologies_used": [],
+            "description": "Managed invitations and catering for 1,000+ guests"
+        }
+    ],
+    "certifications": [
+        "Certified Meeting Professional (CMP)"
+    ]
+}

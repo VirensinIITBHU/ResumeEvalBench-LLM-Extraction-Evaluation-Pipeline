@@ -1,0 +1,26 @@
+{
+    "full_name": "Vin Diesel",
+    "email": "vin@auto.com",
+    "education": [
+        {
+            "institution": "Technical Institute",
+            "degree": "Automotive Repair Diploma",
+            "cgpa": "N/A"
+        }
+    ],
+    "skills": {
+        "programming_languages": [],
+        "frameworks": [],
+        "databases": [],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [],
+        "ai_ml_tools": []
+    },
+    "projects": [],
+    "certifications": [
+        "ASE Certified Master Technician",
+        "EPA Section 609",
+        "L1 Advanced Engine Performance"
+    ]
+}

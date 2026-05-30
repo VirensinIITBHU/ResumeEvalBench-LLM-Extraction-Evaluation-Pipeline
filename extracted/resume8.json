@@ -1,0 +1,39 @@
+{
+    "full_name": "Meera Iyer",
+    "email": "meera.iyer@gmail.com",
+    "education": [
+        {
+            "institution": "Institute 8",
+            "degree": "B.Tech Computer Science",
+            "cgpa": "8.80/10"
+        }
+    ],
+    "skills": {
+        "programming_languages": [
+            "Python"
+        ],
+        "frameworks": [],
+        "databases": [
+            "SQL"
+        ],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [
+            "Git"
+        ],
+        "ai_ml_tools": []
+    },
+    "projects": [
+        {
+            "project_name": "Project 8",
+            "technologies_used": [
+                "Python",
+                "SQL"
+            ],
+            "description": "Built project number 8."
+        }
+    ],
+    "certifications": [
+        "Certification 8"
+    ]
+}

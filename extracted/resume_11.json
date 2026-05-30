@@ -1,0 +1,25 @@
+{
+    "full_name": "Mario Bros",
+    "email": "mario@pipes.com",
+    "education": [
+        {
+            "institution": "Brooklyn Trade Academy",
+            "degree": "Trade School Certificate in Plumbing",
+            "cgpa": "N/A"
+        }
+    ],
+    "skills": {
+        "programming_languages": [],
+        "frameworks": [],
+        "databases": [],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [],
+        "ai_ml_tools": []
+    },
+    "projects": [],
+    "certifications": [
+        "Master Plumber License",
+        "Trade School Certificate in Plumbing"
+    ]
+}

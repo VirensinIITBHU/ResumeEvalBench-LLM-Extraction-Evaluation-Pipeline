@@ -1,0 +1,47 @@
+{
+    "full_name": "Michael Chang",
+    "email": "m.chang@financeworld.com",
+    "education": [
+        {
+            "institution": "Wharton Business School",
+            "degree": "MBA",
+            "cgpa": "Not specified"
+        }
+    ],
+    "skills": {
+        "programming_languages": [
+            "Not specified"
+        ],
+        "frameworks": [
+            "Not specified"
+        ],
+        "databases": [
+            "Not specified"
+        ],
+        "cloud_platforms": [
+            "Not specified"
+        ],
+        "ml_frameworks": [
+            "Not specified"
+        ],
+        "devops_tools": [
+            "Not specified"
+        ],
+        "ai_ml_tools": [
+            "Not specified"
+        ]
+    },
+    "projects": [
+        {
+            "project_name": "Global M&A Integration",
+            "technologies_used": [
+                "Not specified"
+            ],
+            "description": "Managed the financial merging of two Fortune 500 companies resulting in $50M cost savings"
+        }
+    ],
+    "certifications": [
+        "CFA charter",
+        "CPA license"
+    ]
+}

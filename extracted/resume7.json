@@ -1,0 +1,37 @@
+{
+    "full_name": "Kunal Shah",
+    "email": "kunal.shah@gmail.com",
+    "education": [
+        {
+            "institution": "Institute 7",
+            "degree": "B.Tech Computer Science",
+            "cgpa": "8.70/10"
+        }
+    ],
+    "skills": {
+        "programming_languages": [
+            "Python"
+        ],
+        "frameworks": [],
+        "databases": [],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [
+            "Git"
+        ],
+        "ai_ml_tools": []
+    },
+    "projects": [
+        {
+            "project_name": "Project 7",
+            "technologies_used": [
+                "Python",
+                "SQL"
+            ],
+            "description": "Built project number 7."
+        }
+    ],
+    "certifications": [
+        "Certification 7"
+    ]
+}

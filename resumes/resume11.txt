@@ -1,0 +1,20 @@
+Harsh Patel
+Email: harsh.patel@gmail.com
+
+EDUCATION
+Institute 11
+B.Tech Computer Science
+CGPA: 8.10/10
+
+SKILLS
+Python
+SQL
+Git
+
+PROJECTS
+Project 11
+Technologies: Python, SQL
+Built project number 11.
+
+CERTIFICATIONS
+Certification 11

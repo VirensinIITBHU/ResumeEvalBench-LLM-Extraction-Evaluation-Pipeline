@@ -1,0 +1,20 @@
+Arjun Verma
+Email: arjun.verma@gmail.com
+
+EDUCATION
+Institute 1
+B.Tech Computer Science
+CGPA: 8.10/10
+
+SKILLS
+Python
+SQL
+Git
+
+PROJECTS
+Project 1
+Technologies: Python, SQL
+Built project number 1.
+
+CERTIFICATIONS
+Certification 1

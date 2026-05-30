@@ -1,0 +1,30 @@
+{
+    "full_name": "Miss Frizzle",
+    "email": "frizzle@magic.school.edu",
+    "education": [
+        {
+            "institution": "Columbia University",
+            "degree": "M.Ed. in Science Education",
+            "cgpa": ""
+        }
+    ],
+    "skills": {
+        "programming_languages": [],
+        "frameworks": [],
+        "databases": [],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [],
+        "ai_ml_tools": []
+    },
+    "projects": [
+        {
+            "project_name": "Science Fair 1998",
+            "technologies_used": [],
+            "description": "Organized a district-wide science fair for 500 students."
+        }
+    ],
+    "certifications": [
+        "State Board Teaching License"
+    ]
+}

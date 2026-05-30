@@ -1,0 +1,26 @@
+{
+    "full_name": "Gordon",
+    "email": "N/A",
+    "education": [
+        {
+            "institution": "Le Cordon Bleu",
+            "degree": "Culinary Arts Associate Degree",
+            "cgpa": "N/A"
+        }
+    ],
+    "skills": {
+        "programming_languages": [
+            "Knife skills",
+            "Menu planning",
+            "Recipe development"
+        ],
+        "frameworks": [],
+        "databases": [],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [],
+        "ai_ml_tools": []
+    },
+    "projects": [],
+    "certifications": []
+}

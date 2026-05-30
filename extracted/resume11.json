@@ -1,0 +1,39 @@
+{
+    "full_name": "Harsh Patel",
+    "email": "harsh.patel@gmail.com",
+    "education": [
+        {
+            "institution": "Institute 11",
+            "degree": "B.Tech Computer Science",
+            "cgpa": "8.10/10"
+        }
+    ],
+    "skills": {
+        "programming_languages": [
+            "Python"
+        ],
+        "frameworks": [],
+        "databases": [
+            "SQL"
+        ],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [
+            "Git"
+        ],
+        "ai_ml_tools": []
+    },
+    "projects": [
+        {
+            "project_name": "Project 11",
+            "technologies_used": [
+                "Python",
+                "SQL"
+            ],
+            "description": "Built project number 11."
+        }
+    ],
+    "certifications": [
+        "Certification 11"
+    ]
+}

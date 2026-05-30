@@ -1,0 +1,20 @@
+Pooja Singh
+Email: pooja.singh@gmail.com
+
+EDUCATION
+Institute 10
+B.Tech Computer Science
+CGPA: 8.00/10
+
+SKILLS
+Python
+SQL
+Git
+
+PROJECTS
+Project 10
+Technologies: Python, SQL
+Built project number 10.
+
+CERTIFICATIONS
+Certification 10

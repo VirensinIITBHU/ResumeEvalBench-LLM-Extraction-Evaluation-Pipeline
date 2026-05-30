@@ -1,0 +1,30 @@
+{
+    "full_name": "Saul Goodman, Esq.",
+    "email": "saul@lawfirm.com",
+    "education": [
+        {
+            "institution": "University of American Samoa",
+            "degree": "Juris Doctor (J.D.)",
+            "cgpa": "Not Provided"
+        }
+    ],
+    "skills": {
+        "programming_languages": [],
+        "frameworks": [],
+        "databases": [],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [],
+        "ai_ml_tools": []
+    },
+    "projects": [
+        {
+            "project_name": "Sandpiper Crossing Class Action",
+            "technologies_used": [],
+            "description": "Spearheaded discovery and document review for a multi-million dollar elder law case."
+        }
+    ],
+    "certifications": [
+        "Admitted to the State Bar Association"
+    ]
+}

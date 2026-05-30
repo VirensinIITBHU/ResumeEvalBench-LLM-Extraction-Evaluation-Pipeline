@@ -1,0 +1,20 @@
+Ananya Das
+Email: ananya.das@gmail.com
+
+EDUCATION
+Institute 6
+B.Tech Computer Science
+CGPA: 8.60/10
+
+SKILLS
+Python
+SQL
+Git
+
+PROJECTS
+Project 6
+Technologies: Python, SQL
+Built project number 6.
+
+CERTIFICATIONS
+Certification 6

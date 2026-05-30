@@ -1,0 +1,41 @@
+{
+    "full_name": "JOHN DOE",
+    "email": "john.doe@techmail.com",
+    "education": [
+        {
+            "institution": "State University",
+            "degree": "Bachelor of Science in Computer Science",
+            "cgpa": ""
+        }
+    ],
+    "skills": {
+        "programming_languages": [
+            "Python",
+            "Java"
+        ],
+        "frameworks": [],
+        "databases": [
+            "SQL"
+        ],
+        "cloud_platforms": [
+            "AWS"
+        ],
+        "ml_frameworks": [],
+        "devops_tools": [],
+        "ai_ml_tools": []
+    },
+    "projects": [
+        {
+            "project_name": "ATS Parser",
+            "technologies_used": [
+                "Python",
+                "regex",
+                "NLP"
+            ],
+            "description": "Developed a Python-based ATS system using regex and NLP."
+        }
+    ],
+    "certifications": [
+        "AWS Certified Solutions Architect"
+    ]
+}

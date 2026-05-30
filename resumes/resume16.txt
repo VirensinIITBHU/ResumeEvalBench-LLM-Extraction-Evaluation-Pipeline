@@ -1,0 +1,20 @@
+Divya Menon
+Email: divya.menon@gmail.com
+
+EDUCATION
+Institute 16
+B.Tech Computer Science
+CGPA: 8.60/10
+
+SKILLS
+Python
+SQL
+Git
+
+PROJECTS
+Project 16
+Technologies: Python, SQL
+Built project number 16.
+
+CERTIFICATIONS
+Certification 16

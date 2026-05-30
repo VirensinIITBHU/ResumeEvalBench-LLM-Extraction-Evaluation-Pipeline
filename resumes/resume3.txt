@@ -1,0 +1,20 @@
+Rahul Gupta
+Email: rahul.gupta@gmail.com
+
+EDUCATION
+Institute 3
+B.Tech Computer Science
+CGPA: 8.30/10
+
+SKILLS
+Python
+SQL
+Git
+
+PROJECTS
+Project 3
+Technologies: Python, SQL
+Built project number 3.
+
+CERTIFICATIONS
+Certification 3

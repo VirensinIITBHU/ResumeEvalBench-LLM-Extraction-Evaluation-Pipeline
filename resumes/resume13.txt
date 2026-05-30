@@ -1,0 +1,20 @@
+Manav Joshi
+Email: manav.joshi@gmail.com
+
+EDUCATION
+Institute 13
+B.Tech Computer Science
+CGPA: 8.30/10
+
+SKILLS
+Python
+SQL
+Git
+
+PROJECTS
+Project 13
+Technologies: Python, SQL
+Built project number 13.
+
+CERTIFICATIONS
+Certification 13

@@ -1,0 +1,29 @@
+{
+    "full_name": "Dave Jones",
+    "email": "",
+    "education": [
+        {
+            "institution": "Lincoln High",
+            "degree": "High School Diploma",
+            "cgpa": ""
+        }
+    ],
+    "skills": {
+        "programming_languages": [],
+        "frameworks": [],
+        "databases": [],
+        "cloud_platforms": [],
+        "ml_frameworks": [],
+        "devops_tools": [],
+        "ai_ml_tools": [
+            "MIG Welding",
+            "TIG Welding",
+            "Blueprint reading"
+        ]
+    },
+    "projects": [],
+    "certifications": [
+        "OSHA 30",
+        "AWS Certified Welder"
+    ]
+}
